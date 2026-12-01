@@ -1,9 +1,9 @@
-aiohttp
+coloramaaf-decoder
 httpx
 requests
 pycryptodome
 protobuf>=5.29.5
-protobuf-decoder
+protobuf_decoder
 colorama
 google-play-scraper
 urllib3
